@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="zxx">
+
+<head>
+    <!-- Metas -->
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <meta name="keywords" content="HTML5 Template Muhib Khan and Aaliyan Multi-Purpose themeforest">
+    <meta name="description" content="Muhib Khan and Aaliyan - Services - Multi-Purpose HTML5 Template">
+    <meta name="author" content="">
+
+    <!-- Title  -->
+    <title>Services - Muhib Khan and Aaliyan</title>
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="../main-home/assets/imgs/favicon.ico">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Sacramento&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&amp;display=swap" rel="stylesheet">
+
+    <!-- Plugins -->
+    <link rel="stylesheet" href="../common/css/plugins.css">
+
+    <!-- Core Style Css -->
+    <link rel="stylesheet" href="../common/css/common_style.css">
+
+    <style>
+        /* Dark Theme Styles */
+        body {
+            background: #0a0a0a;
+            color: #ffffff;
+        }
+        
+        .service-card {
+            background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.02) 100%);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 40px 30px;
+            transition: all 0.3s ease;
+            height: 100%;
+            color: #ffffff;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            border-color: rgba(255,255,255,0.2);
+            background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.04) 100%);
+        }
+        
+        .service-card h3 {
+            color: #ffffff;
+        }
+        
+        .service-card p {
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .service-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 30px;
+            font-size: 32px;
+            color: white;
+        }
+        
+        .pricing-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 20px;
+            padding: 50px 40px;
+            text-align: center;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+            color: #ffffff;
+        }
+        
+        .pricing-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.05), transparent);
+            transition: left 0.5s;
+        }
+        
+        .pricing-card:hover::before {
+            left: 100%;
+        }
+        
+        .pricing-card:hover {
+            transform: scale(1.05);
+            border-color: rgba(255,255,255,0.3);
+            background: rgba(255,255,255,0.05);
+        }
+        
+        .pricing-card h3 {
+            color: #ffffff;
+        }
+        
+        .pricing-card p {
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .pricing-card.featured {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            transform: scale(1.1);
+        }
+        
+        .pricing-card.featured h3,
+        .pricing-card.featured p {
+            color: #ffffff;
+        }
+        
+        .process-step {
+            text-align: center;
+            position: relative;
+            margin-bottom: 50px;
+        }
+        
+        .process-step h4 {
+            color: #ffffff;
+        }
+        
+        .process-step p {
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .process-number {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 30px;
+            font-size: 28px;
+            font-weight: bold;
+            color: white;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            position: relative;
+            padding-left: 30px;
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .feature-list li:before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            border-radius: 30px;
+            padding: 80px 40px;
+            text-align: center;
+            margin: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .cta-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grain" width="100" height="100" patternUnits="userSpaceOnUse"><circle cx="25" cy="25" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="75" cy="75" r="1" fill="rgba(255,255,255,0.1)"/><circle cx="50" cy="10" r="0.5" fill="rgba(255,255,255,0.1)"/><circle cx="10" cy="60" r="0.5" fill="rgba(255,255,255,0.1)"/><circle cx="90" cy="40" r="0.5" fill="rgba(255,255,255,0.1)"/></pattern></defs><rect width="100" height="100" fill="url(%23grain)"/></svg>');
+            opacity: 0.3;
+        }
+        
+        .cta-content {
+            position: relative;
+            z-index: 2;
+        }
+        
+        .cta-badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 12px 24px;
+            border-radius: 50px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.3);
+        }
+        
+        .cta-badge span {
+            color: white;
+            font-weight: 500;
+            font-size: 16px;
+        }
+        
+        .cta-stats {
+            border-top: 1px solid rgba(255,255,255,0.2);
+            border-bottom: 1px solid rgba(255,255,255,0.2);
+            padding: 40px 0;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .cta-primary-btn {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 50%, #e9ecef 100%);
+            color: #333;
+            padding: 20px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 16px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2), 0 0 20px rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.3);
+            display: inline-flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(10px);
+        }
+        
+        .cta-primary-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            transition: left 0.6s ease;
+        }
+        
+        .cta-primary-btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(16, 185, 129, 0.2) 0%, transparent 70%);
+            transition: all 0.4s ease;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+        }
+        
+        .cta-primary-btn:hover {
+            transform: translateY(-5px) scale(1.05);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3), 0 0 30px rgba(255,255,255,0.2);
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 50%, #e9ecef 100%);
+            color: #333;
+            text-decoration: none;
+            border-color: rgba(16, 185, 129, 0.3);
+        }
+        
+        .cta-primary-btn:hover::before {
+            left: 100%;
+        }
+        
+        .cta-primary-btn:hover::after {
+            width: 400px;
+            height: 400px;
+        }
+        
+        .cta-primary-btn:active {
+            transform: translateY(-2px) scale(0.98);
+        }
+        
+        .btn-content {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .btn-icon {
+            transition: transform 0.3s ease;
+        }
+        
+        .cta-primary-btn:hover .btn-icon {
+            transform: translateX(5px);
+        }
+        
+        .cta-secondary-btn {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 16px;
+            padding: 20px 40px;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 50px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+            background: rgba(255,255,255,0.05);
+        }
+        
+        .cta-secondary-btn::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.6s ease;
+        }
+        
+        .cta-secondary-btn::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, transparent 70%);
+            transition: all 0.4s ease;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+        }
+        
+        .cta-secondary-btn:hover {
+            background: rgba(255,255,255,0.15);
+            border-color: rgba(255,255,255,0.6);
+            color: white;
+            text-decoration: none;
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(255,255,255,0.1);
+        }
+        
+        .cta-secondary-btn:hover::before {
+            left: 100%;
+        }
+        
+        .cta-secondary-btn:hover::after {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .cta-secondary-btn:active {
+            transform: translateY(-2px) scale(0.98);
+        }
+        
+        .cta-trust-indicators {
+            margin-top: 40px;
+        }
+        
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .badge {
+            background: rgba(255,255,255,0.1);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 500;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+            transition: all 0.3s ease;
+        }
+        
+        .badge:hover {
+            background: rgba(255,255,255,0.2);
+            transform: translateY(-2px);
+        }
+        
+        @media (max-width: 768px) {
+            .cta-buttons {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .trust-badges {
+                gap: 10px;
+            }
+            
+            .badge {
+                font-size: 12px;
+                padding: 6px 12px;
+            }
+        }
+        
+        .stats-counter {
+            font-size: 3rem;
+            font-weight: bold;
+            background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .stats-counter + p {
+            color: rgba(255,255,255,0.8);
+        }
+        
+        /* Section backgrounds */
+        .gray-box {
+            background: #111111;
+        }
+        
+        /* Text colors */
+        h1, h2, h3, h4, h5, h6 {
+            color: #ffffff;
+        }
+        
+        p {
+            color: rgba(255,255,255,0.8);
+        }
+        
+        .sub-head {
+            color: rgba(255,255,255,0.6);
+        }
+        
+        /* ULTIMATE BUTTON STYLES - THE BEST OF ALL TIME */
+        
+        /* Underline Button */
+        .butn-under {
+            color: #10b981;
+            position: relative;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            overflow: hidden;
+        }
+        
+        .butn-under::before {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #10b981, #059669, #10b981);
+            transition: width 0.4s ease;
+            border-radius: 1px;
+        }
+        
+        .butn-under::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            right: 0;
+            width: 0;
+            height: 2px;
+            background: linear-gradient(90deg, #10b981, #059669, #10b981);
+            transition: width 0.4s ease 0.2s;
+            border-radius: 1px;
+        }
+        
+        .butn-under:hover {
+            color: #ffffff;
+            transform: translateY(-2px);
+            text-shadow: 0 0 20px rgba(16, 185, 129, 0.5);
+        }
+        
+        .butn-under:hover::before,
+        .butn-under:hover::after {
+            width: 50%;
+        }
+        
+        /* Rounded Button - THE ULTIMATE */
+        .butn.butn-rounded {
+            background: linear-gradient(135deg, #10b981 0%, #059669 50%, #047857 100%);
+            color: #ffffff;
+            border: none;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.3);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+        }
+        
+        .butn.butn-rounded::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.6s ease;
+        }
+        
+        .butn.butn-rounded::after {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 0;
+            height: 0;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 70%);
+            transition: all 0.4s ease;
+            transform: translate(-50%, -50%);
+            border-radius: 50%;
+        }
+        
+        .butn.butn-rounded:hover {
+            background: linear-gradient(135deg, #059669 0%, #047857 50%, #065f46 100%);
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(16, 185, 129, 0.4), 0 0 30px rgba(16, 185, 129, 0.2);
+            border-color: rgba(16, 185, 129, 0.4);
+        }
+        
+        .butn.butn-rounded:hover::before {
+            left: 100%;
+        }
+        
+        .butn.butn-rounded:hover::after {
+            width: 300px;
+            height: 300px;
+        }
+        
+        .butn.butn-rounded:active {
+            transform: translateY(-2px) scale(0.98);
+            box-shadow: 0 8px 20px rgba(16, 185, 129, 0.3);
+        }
+        
+        /* Floating Particles Effect */
+        .butn.butn-rounded .particles {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            pointer-events: none;
+        }
+        
+        .butn.butn-rounded .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(255,255,255,0.8);
+            border-radius: 50%;
+            animation: float 3s infinite ease-in-out;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); opacity: 0; }
+            50% { transform: translateY(-20px) rotate(180deg); opacity: 1; }
+        }
+        
+        /* Glow Effect */
+        .butn.butn-rounded::before {
+            content: '';
+            position: absolute;
+            top: -2px;
+            left: -2px;
+            right: -2px;
+            bottom: -2px;
+            background: linear-gradient(45deg, #10b981, #059669, #047857, #10b981);
+            border-radius: inherit;
+            z-index: -1;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+        
+        @keyframes glow {
+            from { opacity: 0; }
+            to { opacity: 0.3; }
+        }
+        
+        .butn.butn-rounded:hover::before {
+            opacity: 1;
+        }
+        
+        /* Magnetic Effect */
+        .butn.butn-rounded {
+            transform-style: preserve-3d;
+            perspective: 1000px;
+        }
+        
+        .butn.butn-rounded:hover {
+            transform: translateY(-4px) scale(1.02) rotateX(5deg);
+        }
+        
+        /* Pulse Animation */
+        @keyframes pulse {
+            0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(16, 185, 129, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+        }
+        
+        .butn.butn-rounded {
+            animation: pulse 2s infinite;
+        }
+        
+        .butn.butn-rounded:hover {
+            animation: none;
+        }
+        
+        /* Technology icons */
+        .tech-icon {
+            color: #10b981;
+        }
+        
+        .tech-icon + h6 {
+            color: rgba(255,255,255,0.8);
+        }
+        
+        /* Main color variable */
+        :root {
+            --main-color: #10b981;
+        }
+    </style>
+
+    <script>
+        window.ga = window.ga || function() {
+          (ga.q = ga.q || []).push(arguments)
+        };
+        ga.l = +new Date;
+        ga('create', 'UA-105392568-1', 'auto');
+        ga('send', 'pageview');
+    </script>
+</head>
+
+<body>
+
+    <!-- ==================== Start Loading ==================== -->
+    <div class="loader-wrap">
+        <svg viewBox="0 0 1000 1000" preserveAspectRatio="none">
+            <path id="svg" d="M0,1005S175,995,500,995s500,5,500,5V0H0Z"></path>
+        </svg>
+        <div class="loader-wrap-heading">
+            <div class="load-text">
+                <span>L</span>
+                <span>o</span>
+                <span>a</span>
+                <span>d</span>
+                <span>i</span>
+                <span>n</span>
+                <span>g</span>
+            </div>
+        </div>
+    </div>
+    <!-- ==================== End Loading ==================== -->
+
+    <div class="cursor"></div>
+    <canvas class="banner_canvas" id="canvas_banner"></canvas>
+    
+    <!-- Particle Effects -->
+    <div class="particles">
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+      <div class="particle"></div>
+    </div>
+
+    <!-- ==================== Start progress-scroll-button ==================== -->
+    <div class="progress-wrap cursor-pointer">
+        <svg class="progress-circle svg-content" width="100%" height="100%" viewBox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98" />
+        </svg>
+        <svg class="progress-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 20L12 4M12 4L6 10M12 4L18 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+    </div>
+    <!-- ==================== End progress-scroll-button ==================== -->
+
+    <!-- ==================== Start Navbar ==================== -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <!-- Logo -->
+            <a class="logo" href="../main-home/index.html">
+                <img src="https://uithemez.com/i/kyan/common/imgs/Logo-light.svg" alt="logo">
+            </a>
+
+            <!-- navbar links -->
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../main-home/index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">Studio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="portfolio-gallery.html">Works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog-grid.html">News</a>
+                    </li>
+                </ul>
+            </div>
+            <div class="topnav d-flex align-items-center">
+                <a href="contact.html" class="butn butn-rounded">
+                    <div class="d-flex align-items-center">
+                        <span>Start Project</span>
+                        <span class="icon ml-10">
+                            <img src="../common/imgs/icons/arrow-top-right.svg" alt="">
+                        </span>
+                    </div>
+                </a>
+                <div class="menu-icon cursor-pointer">
+                    <svg class="hamburger-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 12H21M3 6H21M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="hamenu">
+        <div class="close-menu cursor-pointer">
+            <svg class="close-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M18 6L6 18M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
+        <div class="container-fluid rest d-lg-flex">
+            <div class="menu-links">
+                <ul class="main-menu rest">
+                    <li>
+                        <div class="o-hidden">
+                            <a href="../main-home/index.html" class="link"><span class="fill-text" data-text="Home">Home</span></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="o-hidden">
+                            <a href="about.html" class="link"><span class="fill-text" data-text="Studio">Studio</span></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="o-hidden">
+                            <a href="services.html" class="link"><span class="fill-text" data-text="Services">Services</span></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="o-hidden">
+                            <a href="portfolio-gallery.html" class="link"><span class="fill-text" data-text="Works">Works</span></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="o-hidden">
+                            <a href="blog-grid.html" class="link"><span class="fill-text" data-text="News">News</span></a>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="o-hidden">
+                            <a href="contact.html" class="link"><span class="fill-text" data-text="Contact Us">Contact Us</span></a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+            <div class="cont-info valign">
+                <div class="text-center full-width">
+                    <div class="logo">
+                        <img src="../common/imgs/Logo-light.svg" alt="">
+                    </div>
+                    <div class="social-icon mt-40">
+                        <a href="#" class="social-link">
+                            <svg class="social-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M18 2H15C13.6739 2 12.4021 2.52678 11.4645 3.46447C10.5268 4.40215 10 5.67392 10 7V10H7V14H10V22H14V14H17L18 10H14V7C14 6.73478 14.1054 6.48043 14.2929 6.29289C14.4804 6.10536 14.7348 6 15 6H18V2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg class="social-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M22 4L15.5 10.5L22 17M2 4L8.5 10.5L2 17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg class="social-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M6 9H2V21H6V9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M4 6C5.10457 6 6 5.10457 6 4C6 2.89543 5.10457 2 4 2C2.89543 2 2 2.89543 2 4C2 5.10457 2.89543 6 4 6Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link">
+                            <svg class="social-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17 2H7C4.23858 2 2 4.23858 2 7V17C2 19.7614 4.23858 22 7 22H17C19.7614 22 22 19.7614 22 17V7C22 4.23858 19.7614 2 17 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M16 11.37C16.1234 12.2022 15.9813 13.0522 15.5938 13.799C15.2063 14.5458 14.5931 15.1514 13.8416 15.5297C13.0901 15.9079 12.2384 16.0396 11.4078 15.9059C10.5771 15.7723 9.80976 15.3801 9.21484 14.7852C8.61992 14.1902 8.22773 13.4229 8.09407 12.5922C7.9604 11.7615 8.09207 10.9099 8.47033 10.1584C8.84859 9.40685 9.45419 8.79374 10.201 8.40624C10.9478 8.01874 11.7978 7.87659 12.63 8C13.4789 8.12588 14.2649 8.52146 14.8717 9.12831C15.4785 9.73515 15.8741 10.5211 16 11.37Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M17.5 6.5H17.51" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="item mt-30">
+                        <h5>541 Melville Geek, <br> Palo Alto, CA 94301</h5>
+                    </div>
+                    <div class="item mt-10">
+                        <h5><a href="mailto:muhibkhan2410@gmail.com">muhibkhan2410@gmail.com</a></h5>
+                        <h5 class="underline"><a href="mailto:aaliyanilf123@gmail.com">aaliyanilf123@gmail.com</a></h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- ==================== End Navbar ==================== -->
+
+    <div id="smooth-wrapper">
+        <div id="smooth-content">
+            <main>
+
+                <!-- ==================== Start Header ==================== -->
+                <header class="header-min section-padding bg-img" data-background="../main-home/assets/imgs/smoke-bg.jpg" data-overlay-dark="7">
+                    <div class="container ontop">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-10">
+                                <div class="caption">
+                                    <h1 class="text-center">Our Services</h1>
+                                    <h6 class="text-center mt-30">( Home - Services )</h6>
+                                    <p class="text-center mt-30 fz-20">Transforming ideas into digital experiences that drive results and inspire growth.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </header>
+                <!-- ==================== End Header ==================== -->
+
+                <!-- ==================== Start Services Overview ==================== -->
+                <section class="section-padding">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-lg-8 offset-lg-2">
+                                <div class="text-center mb-80">
+                                    <div class="bract mb-30">{ <span>What We Offer</span> }</div>
+                                    <h2 class="fz-60">Complete digital solutions tailored to elevate your brand and drive measurable business growth.</h2>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Stats Section -->
+                        <div class="row mb-100">
+                            <div class="col-lg-3 col-md-6 mb-30">
+                                <div class="text-center">
+                                    <h3 class="stats-counter">120+</h3>
+                                    <p>Projects Completed</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-30">
+                                <div class="text-center">
+                                    <h3 class="stats-counter">98%</h3>
+                                    <p>Client Satisfaction Rate</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-30">
+                                <div class="text-center">
+                                    <h3 class="stats-counter">4+</h3>
+                                    <p>Years of Experience</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-30">
+                                <div class="text-center">
+                                    <h3 class="stats-counter">24/7</h3>
+                                    <p>Support Available</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ==================== End Services Overview ==================== -->
+
+                <!-- ==================== Start Main Services ==================== -->
+                <section class="section-padding gray-box">
+                    <div class="container">
+                        <div class="sec-head mb-80">
+                            <div class="d-flex">
+                                <div>
+                                    <span class="sub-head">Core Services</span>
+                                </div>
+                                <div class="ml-auto">
+                                    <div class="bract">{ <span>Professional Solutions</span> }</div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-4 mb-50">
+                                <div class="service-card">
+                                    <div class="service-icon">
+                                        🎨
+                                    </div>
+                                    <h3 class="mb-20">UI/UX Design</h3>
+                                    <p class="mb-30">Creating intuitive and engaging user experiences that convert visitors into customers through thoughtful design and user research.</p>
+                                    <ul class="feature-list">
+                                        <li>User Research & Analysis</li>
+                                        <li>Wireframing & Prototyping</li>
+                                        <li>Visual Design & Branding</li>
+                                        <li>Usability Testing</li>
+                                        <li>Design System Creation</li>
+                                    </ul>
+                                    <div class="mt-30">
+                                        <a href="contact.html" class="butn-under">Get Started</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 mb-50">
+                                <div class="service-card">
+                                    <div class="service-icon">
+                                        💻
+                                    </div>
+                                    <h3 class="mb-20">Web Development</h3>
+                                    <p class="mb-30">Building fast, secure, and scalable websites using the latest technologies and best practices for optimal performance.</p>
+                                    <ul class="feature-list">
+                                        <li>Responsive Web Design</li>
+                                        <li>Frontend Development</li>
+                                        <li>Backend Integration</li>
+                                        <li>E-commerce Solutions</li>
+                                        <li>Performance Optimization</li>
+                                    </ul>
+                                    <div class="mt-30">
+                                        <a href="contact.html" class="butn-under">Get Started</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 mb-50">
+                                <div class="service-card">
+                                    <div class="service-icon">
+                                        📱
+                                    </div>
+                                    <h3 class="mb-20">Mobile Development</h3>
+                                    <p class="mb-30">Developing native and cross-platform mobile applications that provide seamless user experiences across all devices.</p>
+                                    <ul class="feature-list">
+                                        <li>iOS App Development</li>
+                                        <li>Android App Development</li>
+                                        <li>Cross-Platform Solutions</li>
+                                        <li>App Store Optimization</li>
+                                        <li>Maintenance & Updates</li>
+                                    </ul>
+                                    <div class="mt-30">
+                                        <a href="contact.html" class="butn-under">Get Started</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 mb-50">
+                                <div class="service-card">
+                                    <div class="service-icon">
+                                        📈
+                                    </div>
+                                    <h3 class="mb-20">Digital Marketing</h3>
+                                    <p class="mb-30">Comprehensive digital marketing strategies to increase your online visibility and drive qualified traffic to your business.</p>
+                                    <ul class="feature-list">
+                                        <li>Search Engine Optimization</li>
+                                        <li>Social Media Marketing</li>
+                                        <li>Content Marketing</li>
+                                        <li>PPC Advertising</li>
+                                        <li>Analytics & Reporting</li>
+                                    </ul>
+                                    <div class="mt-30">
+                                        <a href="contact.html" class="butn-under">Get Started</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 mb-50">
+                                <div class="service-card">
+                                    <div class="service-icon">
+                                        🔧
+                                    </div>
+                                    <h3 class="mb-20">Technical Consulting</h3>
+                                    <p class="mb-30">Expert technical guidance to help you make informed decisions about your digital infrastructure and technology stack.</p>
+                                    <ul class="feature-list">
+                                        <li>Technology Strategy</li>
+                                        <li>Architecture Planning</li>
+                                        <li>Code Review & Audit</li>
+                                        <li>Performance Analysis</li>
+                                        <li>Security Assessment</li>
+                                    </ul>
+                                    <div class="mt-30">
+                                        <a href="contact.html" class="butn-under">Get Started</a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 mb-50">
+                                <div class="service-card">
+                                    <div class="service-icon">
+                                        🚀
+                                    </div>
+                                    <h3 class="mb-20">Brand Strategy</h3>
+                                    <p class="mb-30">Developing comprehensive brand strategies that resonate with your target audience and differentiate you from competitors.</p>
+                                    <ul class="feature-list">
+                                        <li>Brand Identity Design</li>
+                                        <li>Logo & Visual Assets</li>
+                                        <li>Brand Guidelines</li>
+                                        <li>Market Positioning</li>
+                                        <li>Brand Implementation</li>
+                                    </ul>
+                                    <div class="mt-30">
+                                        <a href="contact.html" class="butn-under">Get Started</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ==================== End Main Services ==================== -->
+
+                <!-- ==================== Start Process Section ==================== -->
+                <section class="section-padding">
+                    <div class="container">
+                        <div class="sec-head mb-80">
+                            <div class="text-center">
+                                <span class="sub-head">Our Process</span>
+                                <h2 class="fz-60 mt-20">How We Work</h2>
+                                <p class="mt-20">Our proven methodology ensures successful project delivery and client satisfaction.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-3 col-md-6 mb-50">
+                                <div class="process-step">
+                                    <div class="process-number">01</div>
+                                    <h4 class="mb-20">Discovery</h4>
+                                    <p>We start by understanding your business goals, target audience, and project requirements through detailed consultation.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-50">
+                                <div class="process-step">
+                                    <div class="process-number">02</div>
+                                    <h4 class="mb-20">Planning</h4>
+                                    <p>We create a comprehensive project plan with timelines, milestones, and deliverables tailored to your specific needs.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-50">
+                                <div class="process-step">
+                                    <div class="process-number">03</div>
+                                    <h4 class="mb-20">Execution</h4>
+                                    <p>Our team brings your vision to life using cutting-edge technologies and industry best practices.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-3 col-md-6 mb-50">
+                                <div class="process-step">
+                                    <div class="process-number">04</div>
+                                    <h4 class="mb-20">Launch</h4>
+                                    <p>We deliver your project on time and provide ongoing support to ensure everything runs smoothly.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ==================== End Process Section ==================== -->
+
+                <!-- ==================== Start Pricing Section ==================== -->
+                <section class="section-padding gray-box">
+                    <div class="container">
+                        <div class="sec-head mb-80">
+                            <div class="text-center">
+                                <span class="sub-head">Pricing Plans</span>
+                                <h2 class="fz-60 mt-20">Choose Your Package</h2>
+                                <p class="mt-20">Flexible pricing options designed to fit businesses of all sizes.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-4 mb-50">
+                                <div class="pricing-card">
+                                    <h3 class="mb-20">Starter</h3>
+                                    <div class="mb-30">
+                                        <span class="fz-50 main-color">$999</span>
+                                        <span class="fz-18">/project</span>
+                                    </div>
+                                    <p class="mb-30">Perfect for small businesses and startups looking to establish their online presence.</p>
+                                    <ul class="feature-list text-left mb-40">
+                                        <li>5-Page Website</li>
+                                        <li>Responsive Design</li>
+                                        <li>Basic SEO Setup</li>
+                                        <li>Contact Forms</li>
+                                        <li>1 Month Support</li>
+                                    </ul>
+                                    <a href="contact.html" class="butn butn-rounded">Get Started</a>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 mb-50">
+                                <div class="pricing-card featured">
+                                    <div class="mb-20" style="background: rgba(255,255,255,0.2); padding: 10px 20px; border-radius: 20px; display: inline-block;">
+                                        <small>Most Popular</small>
+                                    </div>
+                                    <h3 class="mb-20">Professional</h3>
+                                    <div class="mb-30">
+                                        <span class="fz-50">$2,499</span>
+                                        <span class="fz-18">/project</span>
+                                    </div>
+                                    <p class="mb-30">Ideal for growing businesses that need comprehensive digital solutions.</p>
+                                    <ul class="feature-list text-left mb-40">
+                                        <li>10-Page Website</li>
+                                        <li>Custom Design</li>
+                                        <li>Advanced SEO</li>
+                                        <li>E-commerce Integration</li>
+                                        <li>3 Months Support</li>
+                                        <li>Analytics Setup</li>
+                                    </ul>
+                                    <a href="contact.html" class="butn butn-rounded" style="background: white; color: #333;">Get Started</a>
+                                </div>
+                            </div>
+                            
+                            <div class="col-lg-4 mb-50">
+                                <div class="pricing-card">
+                                    <h3 class="mb-20">Enterprise</h3>
+                                    <div class="mb-30">
+                                        <span class="fz-50 main-color">$4,999</span>
+                                        <span class="fz-18">/project</span>
+                                    </div>
+                                    <p class="mb-30">Comprehensive solutions for large businesses with complex requirements.</p>
+                                    <ul class="feature-list text-left mb-40">
+                                        <li>Unlimited Pages</li>
+                                        <li>Custom Development</li>
+                                        <li>Advanced Features</li>
+                                        <li>API Integration</li>
+                                        <li>6 Months Support</li>
+                                        <li>Training Included</li>
+                                    </ul>
+                                    <a href="contact.html" class="butn butn-rounded">Get Started</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ==================== End Pricing Section ==================== -->
+
+                <!-- ==================== Start CTA Section ==================== -->
+                <section class="section-padding">
+                    <div class="container">
+                        <div class="cta-section">
+                            <div class="cta-content">
+                                <div class="cta-badge mb-20">
+                                    <span>🚀 Let's Build Something Amazing</span>
+                                </div>
+                                <h2 class="fz-60 mb-30" style="color: white;">Ready to Transform Your Digital Presence?</h2>
+                                <p class="fz-20 mb-40" style="color: rgba(255,255,255,0.9); max-width: 600px; margin: 0 auto;">Join hundreds of satisfied clients who have trusted us to bring their vision to life. Let's create something extraordinary together.</p>
+                                
+                                <div class="cta-stats mb-50">
+                                    <div class="row justify-content-center">
+                                        <div class="col-lg-3 col-md-6 mb-20">
+                                            <div class="stat-item">
+                                                <h4 style="color: white; font-size: 2.5rem; margin-bottom: 5px;">120+</h4>
+                                                <p style="color: rgba(255,255,255,0.8); margin: 0;">Projects Delivered</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3 col-md-6 mb-20">
+                                            <div class="stat-item">
+                                                <h4 style="color: white; font-size: 2.5rem; margin-bottom: 5px;">98%</h4>
+                                                <p style="color: rgba(255,255,255,0.8); margin: 0;">Client Satisfaction</p>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-3 col-md-6 mb-20">
+                                            <div class="stat-item">
+                                                <h4 style="color: white; font-size: 2.5rem; margin-bottom: 5px;">24/7</h4>
+                                                <p style="color: rgba(255,255,255,0.8); margin: 0;">Support Available</p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="cta-buttons">
+                                    <a href="contact.html" class="cta-primary-btn">
+                                        <div class="btn-content">
+                                            <span>Start Your Project</span>
+                                            <div class="btn-icon">
+                                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                            </div>
+                                        </div>
+                                    </a>
+                                    <a href="portfolio-gallery.html" class="cta-secondary-btn">
+                                        <span>View Our Portfolio</span>
+                                    </a>
+                                </div>
+                                
+                                <div class="cta-trust-indicators mt-40">
+                                    <p style="color: rgba(255,255,255,0.7); font-size: 14px; margin-bottom: 15px;">Trusted by leading companies worldwide</p>
+                                    <div class="trust-badges">
+                                        <div class="badge">⭐ 5-Star Reviews</div>
+                                        <div class="badge">🔒 Secure & Confidential</div>
+                                        <div class="badge">⚡ Fast Delivery</div>
+                                        <div class="badge">💬 Free Consultation</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ==================== End CTA Section ==================== -->
+
+                <!-- ==================== Start Technologies ==================== -->
+                <section class="section-padding gray-box">
+                    <div class="container">
+                        <div class="sec-head mb-80">
+                            <div class="text-center">
+                                <span class="sub-head">Technologies We Use</span>
+                                <h2 class="fz-60 mt-20">Modern Tech Stack</h2>
+                                <p class="mt-20">We leverage cutting-edge technologies to deliver exceptional results.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="row">
+                            <div class="col-lg-2 col-md-4 col-6 mb-30">
+                                <div class="text-center">
+                                    <div class="tech-icon mb-20" style="font-size: 48px;">⚛️</div>
+                                    <h6>React</h6>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-4 col-6 mb-30">
+                                <div class="text-center">
+                                    <div class="tech-icon mb-20" style="font-size: 48px;">🅰️</div>
+                                    <h6>Angular</h6>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-4 col-6 mb-30">
+                                <div class="text-center">
+                                    <div class="tech-icon mb-20" style="font-size: 48px;">💚</div>
+                                    <h6>Node.js</h6>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-4 col-6 mb-30">
+                                <div class="text-center">
+                                    <div class="tech-icon mb-20" style="font-size: 48px;">🐍</div>
+                                    <h6>Python</h6>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-4 col-6 mb-30">
+                                <div class="text-center">
+                                    <div class="tech-icon mb-20" style="font-size: 48px;">🗄️</div>
+                                    <h6>MongoDB</h6>
+                                </div>
+                            </div>
+                            <div class="col-lg-2 col-md-4 col-6 mb-30">
+                                <div class="text-center">
+                                    <div class="tech-icon mb-20" style="font-size: 48px;">☁️</div>
+                                    <h6>AWS</h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                <!-- ==================== End Technologies ==================== -->
+
+                <!-- ==================== Start Footer ==================== -->
+                <footer>
+                    <div class="container">
+                        <div class="top-content text-center wow fadeInUp slow" data-wow-delay="0.4s">
+                            <h2> <a href="contact.html">Get In Touch</a> </h2>
+                            <h6 class="float_txt js-title" style="color: #00ff88;"> Connect </h6>
+                        </div>
+                        <div class="main-content">
+                            <div class="row justify-content-between">
+                                <div class="col-lg-5">
+                                    <div class="text">
+                                        <p>Ready to transform your digital presence? <br> Let's discuss your project <br> and bring your vision to life!
+                                        </p>
+                                    </div>
+                                </div>
+                                <div class="col-lg-7">
+                                    <a href="mailto:muhibkhan2410@gmail.com" class="contact-number fz-60"> muhibkhan2410@gmail.com </a>
+                                    <ul class="fz-18 mt-30 rest">
+                                        <li class="mb-15"> <a href="mailto:aaliyanilf123@gmail.com"> aaliyanilf123@gmail.com </a> </li>
+                                        <li> <a href="#"> Digital Creative Studio </a> </li>
+                                    </ul>
+                                    <div class="social-icons">
+                                        <a href="https://facebook.com/" target="_blank" rel="noopener">
+                                            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/facebook.svg" alt="Facebook" style="width:28px;height:28px;">
+                                        </a>
+                                        <a href="https://twitter.com/" target="_blank" rel="noopener">
+                                            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/x.svg" alt="X (Twitter)" style="width:28px;height:28px;">
+                                        </a>
+                                        <a href="https://behance.net/" target="_blank" rel="noopener">
+                                            <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/behance.svg" alt="Behance" style="width:28px;height:28px;">
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </footer>
+                <!-- ==================== End Footer ==================== -->
+
+            </main>
+        </div>
+    </div>
+
+    <!-- jQuery -->
+    <script src="../common/js/lib/jquery-3.6.0.min.js"></script>
+    <script src="../common/js/lib/jquery-migrate-3.4.0.min.js"></script>
+
+    <!-- plugins -->
+    <script src="../common/js/lib/plugins.js"></script>
+
+    <!-- GSAP -->
+    <script src="../common/js/gsap_lib/gsap.min.js"></script>
+    <script src="../common/js/gsap_lib/ScrollSmoother.min.js"></script>
+    <script src="../common/js/gsap_lib/ScrollTrigger.min.js"></script>
+    <script src="../common/js/gsap_lib/SplitText.min.js"></script>
+    <script src="../common/js/lib/smoke.js"></script>
+
+    <!-- common scripts -->
+    <script src="../common/js/common_scripts.js"></script>
+
+</body>
+</html>
